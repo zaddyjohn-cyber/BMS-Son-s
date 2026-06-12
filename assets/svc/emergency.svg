@@ -1,0 +1,81 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="24/7 emergency HVAC repair">
+  <defs>
+    <linearGradient id="eBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16202c"/><stop offset="0.55" stop-color="#0f1822"/><stop offset="1" stop-color="#0a121a"/>
+    </linearGradient>
+    <radialGradient id="eRed" cx="0.32" cy="0.34" r="0.6">
+      <stop offset="0" stop-color="#e2543f" stop-opacity="0.55"/><stop offset="1" stop-color="#e2543f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="eBlue" cx="0.82" cy="0.7" r="0.55">
+      <stop offset="0" stop-color="#2f8ad6" stop-opacity="0.4"/><stop offset="1" stop-color="#2f8ad6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="eChrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7fa"/><stop offset="0.35" stop-color="#aeb9c4"/><stop offset="0.55" stop-color="#7d8a96"/><stop offset="0.75" stop-color="#cfd7df"/><stop offset="1" stop-color="#8c98a4"/>
+    </linearGradient>
+    <linearGradient id="eChrome2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe6ec"/><stop offset="0.5" stop-color="#9aa6b2"/><stop offset="1" stop-color="#6c7884"/>
+    </linearGradient>
+    <linearGradient id="eUnit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3744"/><stop offset="1" stop-color="#1a242e"/>
+    </linearGradient>
+    <radialGradient id="eBeacon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6a4d"/><stop offset="0.5" stop-color="#e2543f"/><stop offset="1" stop-color="#b5392a"/>
+    </radialGradient>
+  </defs>
+
+  <!-- night scene -->
+  <rect width="480" height="480" fill="url(#eBg)"/>
+  <rect width="480" height="480" fill="url(#eRed)"/>
+  <rect width="480" height="480" fill="url(#eBlue)"/>
+
+  <!-- faint AC condenser unit in the dark (context) -->
+  <g opacity="0.55">
+    <rect x="300" y="300" width="150" height="120" rx="12" fill="url(#eUnit)"/>
+    <circle cx="375" cy="360" r="42" fill="none" stroke="#3f4e5c" stroke-width="4"/>
+    <g stroke="#3f4e5c" stroke-width="4" stroke-linecap="round">
+      <line x1="375" y1="324" x2="375" y2="396"/><line x1="339" y1="360" x2="411" y2="360"/>
+      <line x1="350" y1="335" x2="400" y2="385"/><line x1="400" y1="335" x2="350" y2="385"/>
+    </g>
+    <g stroke="#34424f" stroke-width="3">
+      <line x1="312" y1="316" x2="438" y2="316"/><line x1="312" y1="408" x2="438" y2="408"/>
+    </g>
+  </g>
+
+  <!-- glowing 24/7 -->
+  <g>
+    <text x="150" y="120" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800" fill="#ffd9cf" opacity="0.95">24/7</text>
+    <text x="150" y="120" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800" fill="#ff7a5e" opacity="0.25">24/7</text>
+    <text x="150" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#9fb0bf">EMERGENCY</text>
+  </g>
+
+  <!-- pulsing alert beacon -->
+  <g>
+    <circle cx="338" cy="92" r="40" fill="#e2543f" opacity="0.18"/>
+    <circle cx="338" cy="92" r="26" fill="url(#eBeacon)"/>
+    <circle cx="338" cy="92" r="26" fill="none" stroke="#ffb3a3" stroke-width="2" opacity="0.6"/>
+    <!-- alert glyph -->
+    <path d="M338 78 l13 23 h-26 z" fill="#fff"/>
+    <rect x="335.6" y="86" width="4.8" height="9" rx="2.4" fill="#b5392a"/>
+    <circle cx="338" cy="98" r="2.4" fill="#b5392a"/>
+    <!-- shine -->
+    <circle cx="330" cy="84" r="6" fill="#ffffff" opacity="0.4"/>
+  </g>
+
+  <!-- large chrome adjustable wrench, diagonal -->
+  <g transform="rotate(-38 250 300)">
+    <!-- handle -->
+    <rect x="232" y="296" width="172" height="34" rx="17" fill="url(#eChrome)" stroke="#5d6873" stroke-width="1.5"/>
+    <rect x="244" y="302" width="150" height="7" rx="3.5" fill="#ffffff" opacity="0.55"/>
+    <!-- head -->
+    <path d="M232 268 a46 46 0 0 0 -46 46 a46 46 0 0 0 46 46 l8 0 0 -22 a26 26 0 0 1 0 -48 l0 -22 z" fill="url(#eChrome2)" stroke="#5d6873" stroke-width="1.5"/>
+    <!-- jaw opening -->
+    <path d="M186 296 l-30 -16 0 22 22 12 z" fill="#0e1620"/>
+    <path d="M186 332 l-30 16 0 -22 22 -12 z" fill="#0e1620"/>
+    <rect x="150" y="300" width="20" height="28" rx="4" fill="#0a121a"/>
+    <!-- adjuster worm -->
+    <rect x="206" y="300" width="14" height="28" rx="4" fill="#6c7884"/>
+    <g stroke="#3f4a55" stroke-width="2"><line x1="208" y1="304" x2="218" y2="304"/><line x1="208" y1="312" x2="218" y2="312"/><line x1="208" y1="320" x2="218" y2="320"/></g>
+    <!-- handle hole -->
+    <circle cx="384" cy="313" r="9" fill="#0e1620"/>
+  </g>
+</svg>

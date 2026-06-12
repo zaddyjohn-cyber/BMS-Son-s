@@ -1,0 +1,11 @@
+# Unrelated project that lives in this folder — do NOT publish
+claude-code-video-toolkit/
+
+# Local tooling / editor config
+.claude/
+*.output
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+desktop.ini

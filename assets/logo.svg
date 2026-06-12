@@ -1,0 +1,28 @@
+<svg width="380" height="100" viewBox="0 0 380 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BMS & Son's Heating and Air Conditioning">
+  <defs>
+    <linearGradient id="lgBadge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b324a"/><stop offset="1" stop-color="#0c1622"/>
+    </linearGradient>
+    <linearGradient id="lgWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd49a"/><stop offset="1" stop-color="#ef6a2e"/>
+    </linearGradient>
+    <linearGradient id="lgCool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a6d4f6"/><stop offset="1" stop-color="#2f8ad6"/>
+    </linearGradient>
+    <clipPath id="lgHouse"><path d="M44 22 70 44.5V74H18V44.5Z"/></clipPath>
+  </defs>
+
+  <!-- emblem -->
+  <rect x="6" y="12" width="76" height="76" rx="19" fill="url(#lgBadge)"/>
+  <rect x="6" y="12" width="76" height="76" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g clip-path="url(#lgHouse)">
+    <rect x="14" y="18" width="30" height="60" fill="url(#lgWarm)"/>
+    <rect x="44" y="18" width="30" height="60" fill="url(#lgCool)"/>
+  </g>
+  <path d="M44 22 70 44.5V74H18V44.5Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44 48.5c1.6 3.2-2.7 4.6-2.7 8a4.6 4.6 0 0 0 9.1.3c1 1.3 1.6 2.6 1.6 4a6.2 6.2 0 0 1-12.4 0c0-6 4.4-7 4.4-12.3z" fill="#ffffff"/>
+
+  <!-- wordmark -->
+  <text x="100" y="48" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#16293c">BMS &amp; Son's</text>
+  <text x="102" y="72" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.4" fill="#5a6b79">HEATING &amp; AIR CONDITIONING</text>
+</svg>

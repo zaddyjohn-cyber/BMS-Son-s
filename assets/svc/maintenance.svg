@@ -1,0 +1,97 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HVAC manifold gauge set for maintenance">
+  <defs>
+    <linearGradient id="mBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7ecf0"/><stop offset="1" stop-color="#c4ccd3"/>
+    </linearGradient>
+    <linearGradient id="mBench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a6470"/><stop offset="1" stop-color="#3c454f"/>
+    </linearGradient>
+    <radialGradient id="mGaugeBlue" cx="0.42" cy="0.36" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.7" stop-color="#dfe9f2"/><stop offset="1" stop-color="#b7c6d4"/>
+    </radialGradient>
+    <radialGradient id="mGaugeRed" cx="0.42" cy="0.36" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.7" stop-color="#f6e0e0"/><stop offset="1" stop-color="#d9b9bb"/>
+    </radialGradient>
+    <linearGradient id="mBezelB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fb4e0"/><stop offset="0.5" stop-color="#2f7cc0"/><stop offset="1" stop-color="#1d5790"/>
+    </linearGradient>
+    <linearGradient id="mBezelR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e88a7e"/><stop offset="0.5" stop-color="#cc3f33"/><stop offset="1" stop-color="#9c2920"/>
+    </linearGradient>
+    <linearGradient id="mManifold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a444f"/><stop offset="0.5" stop-color="#222a32"/><stop offset="1" stop-color="#11161b"/>
+    </linearGradient>
+    <radialGradient id="mAmb" cx="0.5" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- backdrop & bench -->
+  <rect width="480" height="480" fill="url(#mBg)"/>
+  <ellipse cx="240" cy="150" rx="250" ry="170" fill="url(#mAmb)"/>
+  <rect y="332" width="480" height="148" fill="url(#mBench)"/>
+  <rect y="332" width="480" height="5" fill="#6b7682"/>
+  <ellipse cx="240" cy="372" rx="210" ry="30" fill="#000000" opacity="0.25"/>
+
+  <!-- hoses -->
+  <path d="M150 300 C120 360 110 400 150 470" fill="none" stroke="#2f7cc0" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 300 C120 360 110 400 150 470" fill="none" stroke="#5fa0d8" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M330 300 C360 360 372 400 332 470" fill="none" stroke="#cc3f33" stroke-width="16" stroke-linecap="round"/>
+  <path d="M330 300 C360 360 372 400 332 470" fill="none" stroke="#e0746a" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M240 318 C240 380 240 410 240 470" fill="none" stroke="#e0a93f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M240 318 C240 380 240 410 240 470" fill="none" stroke="#f1c873" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- manifold body -->
+  <rect x="150" y="280" width="180" height="56" rx="14" fill="url(#mManifold)"/>
+  <rect x="156" y="286" width="168" height="9" rx="4.5" fill="#ffffff" opacity="0.12"/>
+  <!-- sight glass -->
+  <circle cx="240" cy="308" r="13" fill="#0d1318"/>
+  <circle cx="240" cy="308" r="13" fill="none" stroke="#4a5662" stroke-width="2"/>
+  <circle cx="236" cy="304" r="3.5" fill="#cfe6f5" opacity="0.5"/>
+  <!-- valve knobs -->
+  <circle cx="172" cy="308" r="13" fill="#2f7cc0"/><circle cx="172" cy="308" r="6" fill="#1d5790"/>
+  <circle cx="308" cy="308" r="13" fill="#cc3f33"/><circle cx="308" cy="308" r="6" fill="#9c2920"/>
+
+  <!-- LEFT gauge (low / blue) -->
+  <g>
+    <circle cx="150" cy="200" r="76" fill="url(#mBezelB)"/>
+    <circle cx="150" cy="200" r="76" fill="none" stroke="#15446f" stroke-width="3"/>
+    <circle cx="150" cy="200" r="62" fill="url(#mGaugeBlue)"/>
+    <circle cx="150" cy="200" r="62" fill="none" stroke="#9fb2c2" stroke-width="1.5"/>
+    <!-- ticks -->
+    <g stroke="#3a4856" stroke-width="2">
+      <line x1="150" y1="146" x2="150" y2="156"/><line x1="204" y1="200" x2="194" y2="200"/>
+      <line x1="150" y1="254" x2="150" y2="244"/><line x1="96" y1="200" x2="106" y2="200"/>
+      <line x1="112" y1="162" x2="119" y2="169"/><line x1="188" y1="162" x2="181" y2="169"/>
+      <line x1="112" y1="238" x2="119" y2="231"/><line x1="188" y1="238" x2="181" y2="231"/>
+    </g>
+    <!-- blue arc -->
+    <path d="M104 224 A56 56 0 0 1 110 158" fill="none" stroke="#2f7cc0" stroke-width="6" stroke-linecap="round"/>
+    <!-- needle -->
+    <line x1="150" y1="200" x2="120" y2="166" stroke="#cc3f33" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="150" cy="200" r="8" fill="#26303a"/><circle cx="150" cy="200" r="3" fill="#8b97a1"/>
+    <text x="150" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#5a6b79">LOW</text>
+    <!-- glass glare -->
+    <path d="M112 168 a56 56 0 0 1 64 -10 a56 56 0 0 0 -64 36 z" fill="#ffffff" opacity="0.28"/>
+  </g>
+
+  <!-- RIGHT gauge (high / red) -->
+  <g>
+    <circle cx="330" cy="200" r="76" fill="url(#mBezelR)"/>
+    <circle cx="330" cy="200" r="76" fill="none" stroke="#7d2019" stroke-width="3"/>
+    <circle cx="330" cy="200" r="62" fill="url(#mGaugeRed)"/>
+    <circle cx="330" cy="200" r="62" fill="none" stroke="#c2a3a4" stroke-width="1.5"/>
+    <g stroke="#4a3a3a" stroke-width="2">
+      <line x1="330" y1="146" x2="330" y2="156"/><line x1="384" y1="200" x2="374" y2="200"/>
+      <line x1="330" y1="254" x2="330" y2="244"/><line x1="276" y1="200" x2="286" y2="200"/>
+      <line x1="292" y1="162" x2="299" y2="169"/><line x1="368" y1="162" x2="361" y2="169"/>
+      <line x1="292" y1="238" x2="299" y2="231"/><line x1="368" y1="238" x2="361" y2="231"/>
+    </g>
+    <path d="M330 144 A56 56 0 0 1 384 196" fill="none" stroke="#cc3f33" stroke-width="6" stroke-linecap="round"/>
+    <!-- needle -->
+    <line x1="330" y1="200" x2="356" y2="170" stroke="#cc3f33" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="330" cy="200" r="8" fill="#26303a"/><circle cx="330" cy="200" r="3" fill="#8b97a1"/>
+    <text x="330" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#8a5b5b">HIGH</text>
+    <path d="M292 168 a56 56 0 0 1 64 -10 a56 56 0 0 0 -64 36 z" fill="#ffffff" opacity="0.28"/>
+  </g>
+</svg>

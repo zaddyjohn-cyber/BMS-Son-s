@@ -154,9 +154,16 @@
     if (href === current) link.classList.add("active");
   });
 
-  /* ---------- Section background videos (heating, cooling) ---------- */
-  // Each shows its clip only if it actually loads, and loops just the first 7s.
+  /* ---------- Section background videos (heating, cooling, water heater) ---------- */
+  // Mobile-first: the clips only download on larger screens and when the visitor
+  // isn't on Data Saver. On phones the lightweight animated/photo fallback shows
+  // instead — saving ~0.8 MB and the video decode on every mobile visit.
   var LOOP_SECONDS = 7;
+  // Phones (< 901px) never download the clips; on larger screens they load
+  // unless the visitor has Data Saver / a 2G connection turned on.
+  var conn = navigator.connection || navigator.webkitConnection || navigator.mozConnection;
+  var allowVideo = window.matchMedia("(min-width: 901px)").matches &&
+                   !(conn && (conn.saveData || /^(slow-2g|2g)$/.test(conn.effectiveType || "")));
   document.querySelectorAll(".tp-video, .gs-video").forEach(function (vid) {
     vid.addEventListener("loadeddata", function () {
       vid.style.display = "block";
@@ -169,6 +176,14 @@
     });
     // If the file is missing or invalid, keep it hidden (the animation/photo stays).
     vid.addEventListener("error", function () { vid.style.display = "none"; });
+
+    if (allowVideo) {
+      var source = vid.querySelector("source[data-src]");
+      if (source) {
+        source.src = source.getAttribute("data-src");
+        vid.load();
+      }
+    }
   });
 
   /* ---------- Footer year ---------- */
